@@ -1,0 +1,18 @@
+
+# Personal expense data
+expenses.json
+expenses.tmp
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Editor settings
+.vscode/
+
+# Environment variables
+.env
